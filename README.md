@@ -4,6 +4,16 @@ I was tired of using a slow, old, and unintuitive calculator, so I made my own, 
 
 An independent, open-source financial calculator that follows the keystroke model of the BA II Plus. It is an offline TypeScript calculation engine with a browser interface and an iPhone app. Version 0.1.0 includes numerical functions, all 44 physical key identifiers, worksheet navigation, calculator state, display formatting, completion events, and validated session storage. A local browser keypad and an Expo Go iPhone app are included. The mobile app preserves the existing UI in a bundled WebView and adds native storage, clipboard, safe areas, and haptics.
 
+## Screenshots
+
+![The calculator after solving a 30-year mortgage payment, the theme panel on the back of the case, and the Midnight theme](docs/screenshots/themes.png)
+
+*Left to right: a 30-year, $300,000 mortgage solved with CPT → PMT; the back of the case, where you pick a theme or set your own colors; the same calculation in the Midnight theme.*
+
+![The browser version with the calculator next to the getting-started guide](docs/screenshots/browser.png)
+
+*The browser version, with the getting-started guide beside the keypad.*
+
 ## Download
 
 | Windows | Mac |
